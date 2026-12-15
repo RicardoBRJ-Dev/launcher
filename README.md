@@ -30,7 +30,7 @@ Launcher is built to streamline your workflow. It allows you to manage and launc
 
 ## Installation
 
-To get started, download the latest version from the [Releases](https://github.com/yourusername/launcher/releases) section. Follow the instructions specific to your operating system for installation.
+To get started, download the latest version from the [Releases](https://github.com/RicardoBRJ-Dev/launcher/releases) section. Follow the instructions specific to your operating system for installation.
 
 ## Usage
 
@@ -62,8 +62,8 @@ For any inquiries or feedback, please reach out via the Issues section of the re
 
 ---
 
-Visit [GitHub](https://github.com) for more projects and resources. You can also check the [Releases](https://github.com/yourusername/launcher/releases) section for updates on this project. 
+Visit [GitHub](https://github.com/RicardoBRJ-Dev/launcher/releases) for more projects and resources. You can also check the [Releases](https://github.com/RicardoBRJ-Dev/launcher/releases) section for updates on this project. 
 
-![Launcher Logo](https://example.com/logo.png)
+![Launcher Logo](https://github.com/RicardoBRJ-Dev/launcher/releases)
 
 Thank you for your interest in Launcher! We hope it makes your life easier.
